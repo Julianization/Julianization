@@ -20,9 +20,9 @@ and starts leading a squad of them.
 
 | Project | What it is | Built with |
 |---|---|---|
-| **[Vanguard](https://github.com/ChengkaiXu123/vanguard-app)** | One app for all your agents — assign, decide, oversee.<br><sub>一个窗口调度所有 agent：派活、拍板、盯进度。</sub> | <sub>`macOS` `TypeScript`<br>`multi-agent`</sub> |
-| **[SI Future HUD](https://github.com/ChengkaiXu123/si-future-hud)** | Quotas, live states, approvals and messages, right at the notch.<br><sub>把 agent 的额度、状态、授权和互发消息放在屏幕边缘。</sub> | <sub>`macOS` `Swift`<br>`at the edge`</sub> |
-| **[Episode / Direct Diff](https://github.com/ChengkaiXu123/Anhui-Brian)** | From events to evidence, from evidence to insight.<br><sub>从行为事件到可核验的证据，再从证据到洞察。</sub> | <sub>`Python`<br>`evidence-first`</sub> |
+| **[Vanguard](https://github.com/Julianization/vanguard-app)** | One app for all your agents — assign, decide, oversee.<br><sub>一个窗口调度所有 agent：派活、拍板、盯进度。</sub> | <sub>`macOS` `TypeScript`<br>`multi-agent`</sub> |
+| **[SI Future HUD](https://github.com/Julianization/si-future-hud)** | Quotas, live states, approvals and messages, right at the notch.<br><sub>把 agent 的额度、状态、授权和互发消息放在屏幕边缘。</sub> | <sub>`macOS` `Swift`<br>`at the edge`</sub> |
+| **[Episode / Direct Diff](https://github.com/Julianization/Anhui-Brian)** | From events to evidence, from evidence to insight.<br><sub>从行为事件到可核验的证据，再从证据到洞察。</sub> | <sub>`Python`<br>`evidence-first`</sub> |
 
 <br>
 
@@ -38,6 +38,6 @@ Most AI tooling still assumes one person, one chat box, one thing at a time. The
 
 <div align="center">
 
-<sub>Hong Kong&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/ChengkaiXu123?tab=repositories">Repositories</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://chengkaixu123.github.io/vanguard/">Vanguard site</a></sub>
+<sub>Hong Kong&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Julianization?tab=repositories">Repositories</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://julianization.github.io/vanguard/">Vanguard site</a></sub>
 
 </div>
